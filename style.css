@@ -1,0 +1,188 @@
+body{
+    background-image:url(images/background.jpg);
+    background-size:cover;
+    margin-top: 180px;
+    text-align:center;
+}
+h1{
+    font-size: 52px;
+    font-family:"Lucida Calligraphy",cursive;
+   color:rgb(186, 81, 63);
+}
+p{
+    font-size: 30px;
+    font-family: "Baskerville Old Face",serif;
+    color: #78552D;
+}
+h3{
+    font-size: 34px;
+    font-family: "Baskerville Old Face",serif;
+    color: #78552D;
+}
+button{
+    transition: 0.5s;
+    padding: 10px 20px;
+    font-size: 16px;
+    border-radius: 10px;
+    background-color: #fff64b;
+    color: #513516f1;
+    border: 4px groove #513516f1;
+    box-shadow: 5px 6px 40px #78552d;
+}
+button:hover {
+    background-color: #fff62b;
+    cursor: pointer;
+    transform: translateY(-3px);
+}
+button:active{
+    transform: translateY(3px);
+    box-shadow: 3px 4px 30px;
+}
+.sticker{
+    position:fixed;
+    top: -190px;
+    right:-160px;
+    width:400px;
+    opacity:0.4;
+}
+.sticker1{
+    position:fixed;
+    top:400px;
+    right:1250px;
+    width:300px;
+    opacity:0.9;
+}
+.sticker2{
+    position:fixed;
+    top:-10px;
+    right:1250px;
+    width:300px;
+    opacity:0.4;
+}
+.sticker3{
+    position:fixed;
+    top:400px;
+    right:850px;
+    width:400px;
+    opacity:0.9;
+}
+.flip-horizontally{
+    transform:scaleX(-1);
+    position:fixed;
+    top:50px;
+    right:-10px;
+    width:400px;
+    opacity:0.9;
+}
+.sticker4{
+    position:fixed;
+    top:450px;
+    right:80px;
+    width:220px;
+    opacity:0.9;
+}
+.sticker5{
+    position:fixed;
+    top:500px;
+    right:600px;
+    width:90px;
+    opacity:1;
+}
+.sticker6{
+    position:fixed;
+    top:138px;
+    right:120px;
+    width:70px;
+    opacity:1;
+}
+.sticker7{
+    position:fixed;
+    top:300px;
+    right:180px;
+    width:90px;
+    opacity:1;
+}
+.sticker8{
+    position:fixed;
+    top:60px;
+    right:600px;
+    width:90px;
+    opacity:1;
+}
+.sticker9{
+    position:fixed;
+    top:250px;
+    right:1100px;
+    width:90px;
+    opacity:1;
+}
+.sticker10{
+    position:fixed;
+    top:50px;
+    right:1080px;
+    width:50px;
+    opacity:1;
+}
+.sticker11{
+    position:fixed;
+    top:70px;
+    right:440px;
+    width:48px;
+    opacity:1;
+}
+.sticker12{
+    position:fixed;
+    top:600px;
+    right:300px;
+    width:60px;
+    opacity:1;
+}
+.sticker13{
+    position:fixed;
+    top:450px;
+    right:1000px;
+    width:60px;
+    opacity:1;
+}
+.sticker14{
+    position:fixed;
+    top:410px;
+    right:480px;
+    width:70px;
+    opacity:1;
+}
+.sticker15{
+    position:fixed;
+    top:390px;
+    right:270px;
+    width:70px;
+    opacity:1;
+}
+.sticker16{
+    position:fixed;
+    top:140px;
+    right:290px;
+    width:50px;
+    opacity:1;
+}
+.sticker17{
+    position:fixed;
+    top:300px;
+    right:1250px;
+    width:70px;
+    opacity:1;
+}
+.sticker18{
+    position:fixed;
+    top:100px;
+    right:1000px;
+    width:70px;
+    opacity:1;
+}
+.sticker19{
+    position:fixed;
+    top:580px;
+    right:750px;
+    width:70px;
+    opacity:1;
+}

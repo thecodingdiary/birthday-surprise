@@ -1,0 +1,106 @@
+body{
+     background-image:url(images/background.jpg);
+    background-size:cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+.envelope{
+    position: relative;
+    width: 720px;
+    height: 400px;
+    background-color: #F8D378;
+    border-radius: 5px;
+    opacity: 0.8;
+    border: 2px solid #78552d;
+    box-sizing: border-box;
+}
+.flap{
+    position: absolute;
+    top: 0px;
+    left: 0;
+    right: 0;
+    width: 0;
+    height: 0;
+    border-left:360px solid transparent;
+    border-right:360px solid transparent;
+    border-top:200px solid #F8D378;
+    transform-origin: top;
+    z-index: 3;
+    filter: drop-shadow(1px 0 0 #78552d)
+        drop-shadow(-1px 0 0 #78552d)
+        drop-shadow(0 1px 0 #78552d)
+        drop-shadow(0 -1px 0 #78552d);
+}
+.letter {
+    position: absolute;
+    width: 680px;
+    height: 360px;
+    background-image:url(images/letter.jpg);
+    background-size: cover;
+    justify-content:center;
+    left: 20px;
+    bottom: 10px;
+    z-index: 1;
+    transition: transform 1.5s ease;
+    overflow: hidden;
+}
+.letter.slide{
+    transform: translateY(-120px);
+    z-index: 3;
+}
+.front{
+    position: absolute;
+    inset : 0;
+    background-color:#f8d378;
+    clip-path: polygon(0 0, 50% 50%, 100% 0, 100% 100%, 0 100%);
+    z-index:2;
+    transition : transform 1s ease;
+}
+.seal{
+    position:absolute;
+    width:150px;
+    height:150px;
+    bottom:-90px;
+    left:50%;
+    transform:translateX(-50%);
+    z-index:4;
+    pointer-events: none;
+}
+.flap.open{
+    transform: rotateX(180deg);
+}
+.letter-content{
+    height: 100%;
+    overflow-y: auto;
+    padding:25px;
+    box-sizing: border-box;
+    color: #531613;
+    font-family: "Segoe script", cursive;
+    line-height: 2.5;
+}
+.button3{
+    display:block;
+    position:fixed;
+    bottom:30px;
+    right:30px;
+    transition: 0.5s;
+    padding: 10px 20px;
+    font-size: 16px;
+    border-radius: 10px;
+    background-color: #fff64b;
+    color: #513516f1;
+    border: 4px groove #513516f1;
+    box-shadow: 5px 6px 40px #78552d;
+}
+.button3:hover{
+    background-color: #fff62b;
+    cursor: pointer;
+    transform: translateY(-3px);
+}
+.button3:active{
+     transform: translateY(3px);
+    box-shadow: 3px 4px 30px;
+}

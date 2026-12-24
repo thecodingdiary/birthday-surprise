@@ -1,0 +1,75 @@
+body{
+    background-image:url(images/background.jpg);
+    background-size:cover;
+}
+.memories-container{
+    position:relative;
+    min-height:100vh;
+}
+.photo{
+    position:absolute;
+    background-color:white;
+    padding:20px 20px 30px;
+    box-shadow:3px 3px 2px;
+    transform:rotate(0deg);
+    animation: float 3s ease-in-out calc(var(--start) + 0.8s) forwards,
+                appear 0.8s ease var(--start) backwards,
+                disappear 1.5s ease calc(var(--start) + 3s) forwards;
+}
+.photo img{
+    max-width:400px;
+    max-height:400px;
+    width:auto;
+    height:auto;
+    display:block;
+}
+@keyframes float{
+    0%{
+        transform: translateY(0px) rotate(-5deg);
+    }
+    50%{
+        transform:translateY(15px) rotate(-3deg);
+    }
+    100%{
+        transform:translateY(0px) rotate(-5deg);
+    }
+}
+@keyframes appear{
+    from{
+        opacity:0;
+    }
+    to{
+        opacity:1;
+    }
+}
+@keyframes disappear{
+    from{
+        opacity:1;
+    }
+    to{
+        opacity:0;
+    }
+}
+.button2{
+    display:none;
+    position:fixed;
+    bottom:30px;
+    right:30px;
+    transition: 0.5s;
+    padding: 10px 20px;
+    font-size: 16px;
+    border-radius: 10px;
+    background-color: #fff64b;
+    color: #513516f1;
+    border: 4px groove #513516f1;
+    box-shadow: 5px 6px 40px #78552d;
+}
+.button2:hover{
+    background-color: #fff62b;
+    cursor: pointer;
+    transform: translateY(-3px);
+}
+.button2:active{
+     transform: translateY(3px);
+    box-shadow: 3px 4px 30px;
+}
